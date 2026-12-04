@@ -24,6 +24,30 @@ network discovery, and WebSocket-based dashboard updates.
 Unlike a static dashboard, NETSIGHT collects real network
 information through authorized ARP-based discovery.
 
+
+## Project Screenshots
+
+### Network Intelligence Dashboard
+![Dashboard](screenshots/01-dashboard-overview.png)
+
+### Interactive 3D Network Topology
+![3D Network Topology](screenshots/02-webgl-network-topology.png)
+
+### Device Inspection
+![Device Inspection](screenshots/03-device-inspection.png)
+
+### Security Events
+![Security Events](screenshots/04-security-events.png)
+
+### Live Network Monitoring
+![Live Monitoring](screenshots/07-live-monitoring.png)
+
+### FastAPI Swagger Documentation
+![Swagger API](screenshots/05-swagger-api.png)
+
+### Automated Testing
+![Automated Tests](screenshots/06-automated-tests.png)
+
 ## Key Features
 
 - Real network discovery using Scapy and ARP
